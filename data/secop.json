@@ -1,6 +1,22 @@
 {
- "hora": "2026-11-28T18:38:30.570Z",
+ "hora": "2026-11-29T00:11:29.117Z",
  "contratos": [
+  {
+   "tipo": "contrato",
+   "id": "CO1.PCCNTR.10227030",
+   "entidad": "ALCALDIA DE CAUCASIA",
+   "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA DE RECURSOS PARA LA EJECUCIÓN DE OBRA E INTERVENTORIA PARA EL MEJORAMIENTO; REHABILITACIÓN Y ATENCIÓN DE SITIOS CRÍTICOS DE LA RED VIAL DEL MUNICIPIO DE CAUCASIA; INCLUYENDO ACTIVIDADES DE MITIGACIÓN DEL RIESGO; MANEJO DE EMERGENCIAS Y ESTABILIZACIÓN DE SECTORES AFECTADOS POR FENOMENOS NATURALES.",
+   "contratista": "EMPRESA PARA EL DESARROLLO URBANO, RURAL Y HABITAT DEL URABA EICE EDURHABA",
+   "valor": 951100116,
+   "pagado": null,
+   "facturado": null,
+   "estado": "Aprobado",
+   "inicio": null,
+   "fin": "2026-12-30",
+   "firma": "2026-11-26",
+   "diasAdicionados": 0,
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11283986&isFromPublicArea=True&isModal=true&asPopupView=true"
+  },
   {
    "tipo": "contrato",
    "id": "CO1.PCCNTR.10225287",
@@ -816,22 +832,6 @@
    "firma": "2025-10-20",
    "diasAdicionados": 0,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8871733&isFromPublicArea=True&isModal=true&asPopupView=true"
-  },
-  {
-   "tipo": "contrato",
-   "id": "CO1.PCCNTR.8465115",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "CONTRATO INTERADMINISTRATIVO PARA MEJORAMIENTO DE INFRAESTRUCTURA DEPORTIVA EN EL ESTADIO DE FUTBOL DEL MUNICIPIO DE CAUCASIA ANTIOQUIA",
-   "contratista": "EMPRESA DE DESARROLLO URBANO DE ANDES - EDUAN",
-   "valor": 99766396,
-   "pagado": null,
-   "facturado": null,
-   "estado": "En ejecución",
-   "inicio": "2025-10-23",
-   "fin": "2025-11-23",
-   "firma": "2025-10-17",
-   "diasAdicionados": 0,
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8962497&isFromPublicArea=True&isModal=true&asPopupView=true"
   },
   {
    "tipo": "contrato",
@@ -1925,12 +1925,34 @@
  "procesos": [
   {
    "tipo": "proceso",
+   "id": "CO1.REQ.11436529",
+   "entidad": "ALCALDIA DE CAUCASIA",
+   "objeto": "FORTALECIMIENTO DE LA SECRETARÍA DE INFRAESTRUCTURA EN EL APOYO A LA SUPERVISIÓN DE OBRAS DE MEJORAMIENTO DE VIVIENDA Y MEJORAMIENTO DEL ACCESO DE LA POBLACIÓN A LOS SERVICIOS DE AGUA POTABLE Y SANEAM",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Seleccionado",
+   "firma": "2026-11-26",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288310"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.11431796",
+   "entidad": "ALCALDIA DE CAUCASIA",
+   "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA DE RECURSOS PARA LA EJECUCIÓN DE OBRA E INTERVENTORIA PARA EL MEJORAMIENTO; REHABILITACIÓN Y ATENCIÓN DE SITIOS C",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Seleccionado",
+   "firma": "2026-11-26",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11283986"
+  },
+  {
+   "tipo": "proceso",
    "id": "CO1.REQ.11388397",
    "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
    "objeto": "CM-008-2026 (Presentación de oferta)",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Abierto",
+   "contratista": "CONSTRUDISEÑOS E INGENIERIA S.A.S",
+   "valor": 120113717,
+   "estado": "Seleccionado",
    "firma": "2026-11-18",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11242340"
   },
@@ -2780,28 +2802,6 @@
    "estado": "Publicado",
    "firma": "2025-12-16",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9298449"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9437122",
-   "entidad": "INSTITUCION EDUCATIVA RURAL MARGENTO",
-   "objeto": "ALVARO JOSE NIEBLES VILLA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2025-12-15",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9295342"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9437344",
-   "entidad": "INSTITUCION EDUCATIVA RURAL MARGENTO",
-   "objeto": "JHON MARIO HENAO",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2025-12-15",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9295920"
   }
  ],
  "ok": true
