@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-03T23:22:22.562Z",
+ "hora": "2026-12-04T11:36:46.808Z",
  "contratos": [
   {
    "tipo": "contrato",
@@ -19,22 +19,6 @@
   },
   {
    "tipo": "contrato",
-   "id": "CO1.PCCNTR.10227030",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA DE RECURSOS PARA LA EJECUCIÓN DE OBRA E INTERVENTORIA PARA EL MEJORAMIENTO; REHABILITACIÓN Y ATENCIÓN DE SITIOS CRÍTICOS DE LA RED VIAL DEL MUNICIPIO DE CAUCASIA; INCLUYENDO ACTIVIDADES DE MITIGACIÓN DEL RIESGO; MANEJO DE EMERGENCIAS Y ESTABILIZACIÓN DE SECTORES AFECTADOS POR FENOMENOS NATURALES.",
-   "contratista": "EMPRESA PARA EL DESARROLLO URBANO, RURAL Y HABITAT DEL URABA EICE EDURHABA",
-   "valor": 951100116,
-   "pagado": null,
-   "facturado": null,
-   "estado": "Aprobado",
-   "inicio": null,
-   "fin": "2026-12-30",
-   "firma": "2026-11-26",
-   "diasAdicionados": 0,
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11283986&isFromPublicArea=True&isModal=true&asPopupView=true"
-  },
-  {
-   "tipo": "contrato",
    "id": "CO1.PCCNTR.10225287",
    "entidad": "MUNICIPIO DE TARAZA+",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN ADMINISTRATIVA A TRAVÉS DE LA OPERACIÓN LOGÍSTICA DE LA PARTICIPACIÓN EN LA FINAL DEPARTAMENTAL DE LOS JUEGOS DEPORTIVOS DEPARTAMENTALES EN LOS MUNICIPIOS DE ENVIGADO Y RIONEGRO ANTIOQUIA; CON DEPORTISTAS DEL MUNICIPIO DE TARAZÁ; ANTIOQUIA.",
@@ -42,8 +26,8 @@
    "valor": 48699000,
    "pagado": null,
    "facturado": null,
-   "estado": "Aprobado",
-   "inicio": null,
+   "estado": "En ejecución",
+   "inicio": "2026-11-25",
    "fin": "2026-12-14",
    "firma": "2026-11-25",
    "diasAdicionados": 0,
@@ -1020,9 +1004,9 @@
    "facturado": null,
    "estado": "Modificado",
    "inicio": "2025-09-12",
-   "fin": "2026-11-30",
+   "fin": "2026-12-31",
    "firma": "2025-09-03",
-   "diasAdicionados": 334,
+   "diasAdicionados": 365,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.8407342&isFromPublicArea=True&isModal=true&asPopupView=true"
   },
   {
@@ -1920,6 +1904,22 @@
    "firma": "2024-06-11",
    "diasAdicionados": 0,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6145922&isFromPublicArea=True&isModal=true&asPopupView=true"
+  },
+  {
+   "tipo": "contrato",
+   "id": "CO1.PCCNTR.6399112",
+   "entidad": "ALCALDIA DE CAUCASIA",
+   "objeto": "CONSTRUCCION DE POZO PROFUNDO PARA AGUA EN LA INSTITUCION EDUCATIVA DEL CORREGIMIENTO DE RIO VIEJOEN ZONA RURAL DEL MUNICIPIO DE CAUCASIA - ANTIOQUIA.",
+   "contratista": "CONSTRUDISEÑOS Y SERVICIOS A.M S.A.S",
+   "valor": 70363165,
+   "pagado": null,
+   "facturado": null,
+   "estado": "En ejecución",
+   "inicio": "2024-06-11",
+   "fin": "2024-08-10",
+   "firma": "2024-06-11",
+   "diasAdicionados": 0,
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6140419&isFromPublicArea=True&isModal=true&asPopupView=true"
   }
  ],
  "procesos": [
