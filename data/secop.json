@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-05T11:26:52.176Z",
+ "hora": "2026-12-05T19:26:56.792Z",
  "contratos": [
   {
    "tipo": "contrato",
@@ -19,6 +19,22 @@
   },
   {
    "tipo": "contrato",
+   "id": "CO1.PCCNTR.10227082",
+   "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
+   "objeto": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL A LA CONSTRUCCIÓN DE PAVIMENTO EN CONCRETO RÍGIDO Y OBRAS DE URBANISMO EN DIFERENTES CALLES Y CARRERAS DEL CASCO URBANO DEL MUNICIPIO DE SAN MARTÍN; CESAR; CON BPIN 202600000023297.",
+   "contratista": "CONSTRUDISEÑOS E INGENIERIA S.A.S",
+   "valor": 120113717.51,
+   "pagado": null,
+   "facturado": null,
+   "estado": "En ejecución",
+   "inicio": "2026-12-01",
+   "fin": "2027-04-01",
+   "firma": "2026-11-26",
+   "diasAdicionados": 0,
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11242340&isFromPublicArea=True&isModal=true&asPopupView=true"
+  },
+  {
+   "tipo": "contrato",
    "id": "CO1.PCCNTR.10225287",
    "entidad": "MUNICIPIO DE TARAZA+",
    "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO A LA GESTIÓN ADMINISTRATIVA A TRAVÉS DE LA OPERACIÓN LOGÍSTICA DE LA PARTICIPACIÓN EN LA FINAL DEPARTAMENTAL DE LOS JUEGOS DEPORTIVOS DEPARTAMENTALES EN LOS MUNICIPIOS DE ENVIGADO Y RIONEGRO ANTIOQUIA; CON DEPORTISTAS DEL MUNICIPIO DE TARAZÁ; ANTIOQUIA.",
@@ -32,6 +48,22 @@
    "firma": "2026-11-25",
    "diasAdicionados": 0,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11282051&isFromPublicArea=True&isModal=true&asPopupView=true"
+  },
+  {
+   "tipo": "contrato",
+   "id": "CO1.PCCNTR.10202297",
+   "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
+   "objeto": "CONSTRUCCIÓN DE PAVIMENTO EN CONCRETO RÍGIDO Y OBRAS DE URBANISMO EN DIFERENTES CALLES Y CARRERAS DEL CASCO URBANO DEL MUNICIPIO DE SAN MARTÍN; CESAR; CON BPIN 202600000023297",
+   "contratista": "UT Pavimentos y urbanismo San Martín 2026",
+   "valor": 1801932691.13,
+   "pagado": null,
+   "facturado": null,
+   "estado": "En ejecución",
+   "inicio": "2026-12-01",
+   "fin": "2027-04-01",
+   "firma": "2026-11-25",
+   "diasAdicionados": 0,
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11150206&isFromPublicArea=True&isModal=true&asPopupView=true"
   },
   {
    "tipo": "contrato",
@@ -58,9 +90,9 @@
    "valor": 2649809262.41,
    "pagado": null,
    "facturado": null,
-   "estado": "Aprobado",
-   "inicio": null,
-   "fin": "2027-03-30",
+   "estado": "En ejecución",
+   "inicio": "2026-12-01",
+   "fin": "2027-04-01",
    "firma": "2026-11-18",
    "diasAdicionados": 0,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11120093&isFromPublicArea=True&isModal=true&asPopupView=true"
@@ -1888,38 +1920,6 @@
    "firma": "2024-06-11",
    "diasAdicionados": 0,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6090480&isFromPublicArea=True&isModal=true&asPopupView=true"
-  },
-  {
-   "tipo": "contrato",
-   "id": "CO1.PCCNTR.6398806",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "ADECUACIÓN DE CUBIERTA EN AULA DE LA INSTITUCIÓN EDUCATIVA LICEO CONCEJO MUNICIPAL DE CAUCASIA - ANTIOQUIA.",
-   "contratista": "VAMA SOLUCIONES S.A.S",
-   "valor": 53184621,
-   "pagado": null,
-   "facturado": null,
-   "estado": "En ejecución",
-   "inicio": "2024-06-11",
-   "fin": "2024-07-10",
-   "firma": "2024-06-11",
-   "diasAdicionados": 0,
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6145922&isFromPublicArea=True&isModal=true&asPopupView=true"
-  },
-  {
-   "tipo": "contrato",
-   "id": "CO1.PCCNTR.6399112",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "CONSTRUCCION DE POZO PROFUNDO PARA AGUA EN LA INSTITUCION EDUCATIVA DEL CORREGIMIENTO DE RIO VIEJOEN ZONA RURAL DEL MUNICIPIO DE CAUCASIA - ANTIOQUIA.",
-   "contratista": "CONSTRUDISEÑOS Y SERVICIOS A.M S.A.S",
-   "valor": 70363165,
-   "pagado": null,
-   "facturado": null,
-   "estado": "En ejecución",
-   "inicio": "2024-06-11",
-   "fin": "2024-08-10",
-   "firma": "2024-06-11",
-   "diasAdicionados": 0,
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6140419&isFromPublicArea=True&isModal=true&asPopupView=true"
   }
  ],
  "procesos": [
