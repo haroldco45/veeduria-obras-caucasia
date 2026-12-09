@@ -1,6 +1,22 @@
 {
- "hora": "2026-12-09T04:37:01.065Z",
+ "hora": "2026-12-09T18:39:22.258Z",
  "contratos": [
+  {
+   "tipo": "contrato",
+   "id": "CO1.PCCNTR.10254337",
+   "entidad": "ALCALDIA DE CAUCASIA",
+   "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA DE RECURSOS PARA OPTIMIZACIÓN DE REDES DE ACUEDUCTO Y ALCANTARILLADO EN EL MUNICIPIO DE CAUCASIA; DEPARTAMENTO DE ANTIOQUIA.",
+   "contratista": "EMPRESA PARA EL DESARROLLO URBANO, RURAL Y HABITAT DEL URABA EICE EDURHABA",
+   "valor": 659071743.99,
+   "pagado": null,
+   "facturado": null,
+   "estado": "Aprobado",
+   "inicio": null,
+   "fin": "2026-12-31",
+   "firma": "2026-12-03",
+   "diasAdicionados": 0,
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321261&isFromPublicArea=True&isModal=true&asPopupView=true"
+  },
   {
    "tipo": "contrato",
    "id": "CO1.PCCNTR.10230812",
@@ -368,22 +384,6 @@
    "firma": "2026-08-04",
    "diasAdicionados": 0,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10637247&isFromPublicArea=True&isModal=true&asPopupView=true"
-  },
-  {
-   "tipo": "contrato",
-   "id": "CO1.PCCNTR.9632302",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA DE RECURSOS PARA LA ADECUACIÓN DE INFRAESTRUCTURA FISICA PARA LA INSTALACIÓN DEL ARCHIVO CENTRAL DE LA ALCALDÍA EN EL MUNICIPIO DE CAUCASIA ANTIOQUIA.",
-   "contratista": "EMPRESA DE DESARROLLO URBANO DE ANDES - EDUAN",
-   "valor": 243248405,
-   "pagado": null,
-   "facturado": null,
-   "estado": "Modificado",
-   "inicio": "2026-07-08",
-   "fin": "2026-12-08",
-   "firma": "2026-07-08",
-   "diasAdicionados": 91,
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10473514&isFromPublicArea=True&isModal=true&asPopupView=true"
   },
   {
    "tipo": "contrato",
