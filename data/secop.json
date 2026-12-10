@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-09T18:39:22.258Z",
+ "hora": "2026-12-10T08:00:49.529Z",
  "contratos": [
   {
    "tipo": "contrato",
@@ -1925,6 +1925,39 @@
  "procesos": [
   {
    "tipo": "proceso",
+   "id": "CO1.REQ.11477829",
+   "entidad": "ESE HOSPÍTAL CESAR URIBE PIEDRAHITA",
+   "objeto": "EJECUCIÓN DE LAS OBRAS DE ADECUACIÓN Y AMPLIACIÓN DE LA INFRAESTRUCTURA ELÉCTRICA DE MEDIA Y BAJA TENSIÓN DE LA E.S.E. HOSPITAL CÉSAR URIBE PIEDRAHITA; MEDIANTE LA CONSTRUCCIÓN DE UNA SUBESTACIÓN DE 1",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2026-12-04",
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.11468278",
+   "entidad": "ALCALDIA DE CAUCASIA",
+   "objeto": "CONSTRUCCION DE ANDENES Y MEJORAMIENTO DEL ESPACIO PUBLICO CALLE 10A - ZONA URBANA DEL MUNICIPIO DE CAUCASIA ANTIOQUIA.",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2026-12-03",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321106"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.11468832",
+   "entidad": "ALCALDIA DE CAUCASIA",
+   "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA DE RECURSOS PARA OPTIMIZACIÓN DE REDES DE ACUEDUCTO Y ALCANTARILLADO EN EL MUNICIPIO DE CAUCASIA; DEPARTAMENTO DE",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Seleccionado",
+   "firma": "2026-12-03",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321261"
+  },
+  {
+   "tipo": "proceso",
    "id": "CO1.REQ.11445709",
    "entidad": "EMPRESA DE DESARROLLO URBANO DE ANDES - EDUAN",
    "objeto": "MEJORAMIENTO Y EMBELLECIMIENTO DE LA ETAPA 1 EN LA ZONA EXTERNA DE LA PLAZA DE MERCADO DEL MUNICIPIO DE CAUCASIA DEPARTAMENTO DE ANTIOQUIA.",
@@ -2769,39 +2802,6 @@
    "estado": "Publicado",
    "firma": "2025-12-18",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9313102"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9440106",
-   "entidad": "INSTITUCION EDUCATIVA RURAL CACERI",
-   "objeto": "Omar José Rojas Flórez",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2025-12-16",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9298110"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9440043",
-   "entidad": "INSTITUCION EDUCATIVA RURAL CACERI",
-   "objeto": "CONSTRUDISEÑOS Y SERVICIOS A.M S.A.S.",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2025-12-16",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9298449"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9437122",
-   "entidad": "INSTITUCION EDUCATIVA RURAL MARGENTO",
-   "objeto": "ALVARO JOSE NIEBLES VILLA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2025-12-15",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9295342"
   }
  ],
  "ok": true
