@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-11T17:31:59.182Z",
+ "hora": "2026-12-12T09:05:11.638Z",
  "contratos": [
   {
    "tipo": "contrato",
@@ -1936,17 +1936,6 @@
   },
   {
    "tipo": "proceso",
-   "id": "CO1.REQ.11468278",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "CONSTRUCCION DE ANDENES Y MEJORAMIENTO DEL ESPACIO PUBLICO CALLE 10A - ZONA URBANA DEL MUNICIPIO DE CAUCASIA ANTIOQUIA.",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2026-12-03",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321106"
-  },
-  {
-   "tipo": "proceso",
    "id": "CO1.REQ.11468832",
    "entidad": "ALCALDIA DE CAUCASIA",
    "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA DE RECURSOS PARA OPTIMIZACIÓN DE REDES DE ACUEDUCTO Y ALCANTARILLADO EN EL MUNICIPIO DE CAUCASIA; DEPARTAMENTO DE",
@@ -2274,28 +2263,6 @@
    "estado": "Seleccionado",
    "firma": "2026-08-18",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10728808"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.10830703",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTION OPERATIVA EN EL DESARROLLO Y EJECUCION DE PLANES; PROGRAMAS Y POLITICAS EN ESPACIO PUBLICO EN EL MUNICIPIO DE CAUCASIA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Seleccionado",
-   "firma": "2026-08-11",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10684500"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.10830500",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTION OPERATIVA EN EL DESARROLLO Y EJECUCION DE PLANES; PROGRAMAS Y POLITICAS EN ESPACIO PUBLICO EN EL MUNICIPIO DE CAUCASIA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Seleccionado",
-   "firma": "2026-08-11",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10684916"
   },
   {
    "tipo": "proceso",
@@ -2695,39 +2662,6 @@
   },
   {
    "tipo": "proceso",
-   "id": "CO1.REQ.10071130",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTION OPERATIVA EN EL DESARROLLO Y EJECUCION DE PLANES; PROGRAMAS Y POLITICAS EN ESPACIO PUBLICO EN EL MUNICIPIO DE CAUCASIA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Seleccionado",
-   "firma": "2026-01-30",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9923615"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.10000119",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "FORTALECIMIENTO EN SECRETARIA DE PLANEACION Y DESARROLLO TERRITORIAL; COMO SUPERVISOR DE ESPACIO PUBLICO; PARA EL DESARROLLO Y EJECUCION DE PLANES; PROGRAMAS Y POLITICAS EN EL MUNICIPIO DE CAUCASIA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Seleccionado",
-   "firma": "2026-01-28",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9850816"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9999354",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "PRESTACION DE SERVICIOS DE APOYO A LA GESTIONOPERATIVA EN EL DESARROLLO Y EJECUCION DE PLANES;PROGRAMAS Y POLITICAS EN ESPACIO PUBLICO EN ELMUNICIPIO DE CAUCASIA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Seleccionado",
-   "firma": "2026-01-28",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9849653"
-  },
-  {
-   "tipo": "proceso",
    "id": "CO1.REQ.9841031",
    "entidad": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN RAFAEL.*",
    "objeto": "ARRENDAMIENTO UN BIEN INMUEBLE",
@@ -2802,6 +2736,72 @@
    "estado": "Publicado",
    "firma": "2025-12-18",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9313102"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.9440106",
+   "entidad": "INSTITUCION EDUCATIVA RURAL CACERI",
+   "objeto": "Omar José Rojas Flórez",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2025-12-16",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9298110"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.9440043",
+   "entidad": "INSTITUCION EDUCATIVA RURAL CACERI",
+   "objeto": "CONSTRUDISEÑOS Y SERVICIOS A.M S.A.S.",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2025-12-16",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9298449"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.9437122",
+   "entidad": "INSTITUCION EDUCATIVA RURAL MARGENTO",
+   "objeto": "ALVARO JOSE NIEBLES VILLA",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2025-12-15",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9295342"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.9437344",
+   "entidad": "INSTITUCION EDUCATIVA RURAL MARGENTO",
+   "objeto": "JHON MARIO HENAO",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2025-12-15",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9295920"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.9405031",
+   "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
+   "objeto": "LP-005-2025 (Fase de Selección (Presentación de ofertas))",
+   "contratista": "CONSORCIO POREXCA BC 2026",
+   "valor": 1719136037,
+   "estado": "Seleccionado",
+   "firma": "2025-12-09",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9264374"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.9407572",
+   "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
+   "objeto": "SA-004-2025",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Evaluación",
+   "firma": "2025-12-09",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9267201"
   }
  ],
  "ok": true
