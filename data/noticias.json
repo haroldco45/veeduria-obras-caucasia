@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T07:41:05.872Z",
+ "actualizado": "2026-12-18T14:38:03.372Z",
  "noticias": [
   {
    "titulo": "Bomberos de Caucasia suspenden actividades tras terminar su contrato",
@@ -48,6 +48,14 @@
    "fuente": "Caracol Radio",
    "resumen": "",
    "imagen": null
+  },
+  {
+   "titulo": "Fuertes lluvias dejaron más de 3.000 familias damnificadas en Caucasia, Antioquia",
+   "url": "https://www.bluradio.com/regiones/antioquia/fuertes-lluvias-dejaron-mas-de-3-000-familias-damnificadas-en-caucasia-antioquia-rg10",
+   "fecha": "2026-09-02T13:07:00.000Z",
+   "fuente": "BLU Radio",
+   "resumen": "Las fuertes precipitaciones registradas en las últimas horas en el municipio de Caucasia, en el Bajo Cauca antioqueño, superaron la capacidad de los afluentes y sistemas de alcantarillado, dejando a ...",
+   "imagen": "https://caracoltv.brightspotcdn.com/dims4/default/6ce4e25/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2Fd1%2Ff0%2F595285a2496cb4fdcbb13e6db0c9%2Finundaciones-en-caucasia-antioquia.jpg"
   },
   {
    "titulo": "Gobernación de Antioquia impulsa el desarrollo de Caucasia con obras de infraestructura y vivienda",
@@ -354,6 +362,14 @@
    "imagen": "https://caracoltv.brightspotcdn.com/dims4/default/a6393a3/2147483647/strip/true/crop/727x409+0+80/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F73%2Fbd%2Fc2a051d148209f2787cd8e1dab3e%2Falcalde-electo-caucasia-campana.jpeg"
   },
   {
+   "titulo": "Vendaval en Caucasia (Antioquia) dejo damnificadas a más 400 familias",
+   "url": "https://www.infobae.com/colombia/2023/09/27/vendaval-en-caucasia-antioquia-dejo-damnificadas-a-mas-400-familias/",
+   "fecha": "2023-09-26T23:57:00.000Z",
+   "fuente": "Infobae",
+   "resumen": "Las autoridades y organismos de rescate se encuentran concluyendo el censo de afectados por el desastre, que dejaron inhabilitadas vías principales y secundarias Por José David Rodríguez Durante la ...",
+   "imagen": null
+  },
+  {
    "titulo": "Manifestantes intentaron quemar la alcaldía de Caucasia",
    "url": "https://caracol.com.co/2023/03/03/manifestantes-intentaron-quemar-la-alcaldia-de-caucasia/",
    "fecha": "2023-03-03T09:58:00.000Z",
@@ -368,6 +384,14 @@
    "fuente": "El Colombiano",
    "resumen": "Ni las advertencias de la Gobernación de Antioquia ni los reclamos de la ciudadanía ni la solicitud del presidente Gustavo Petro. Nada valió. En Caucasia no solo hicieron otra vez corralejas sino que, ...",
    "imagen": "https://estaticos.elcolombiano.com/binrepository/680x383/0c0/0d0/none/11101/LUNV/1zmmoz8b_41368469_20230104180520.jpg"
+  },
+  {
+   "titulo": "Procuraduría le pondrá el ojo a las acciones preventivas de riesgo en Hidroituango",
+   "url": "https://www.elcolombiano.com/antioquia/procuraduria-evaluara-gestion-del-riesgo-en-proyecto-hidroituango-LK18655583",
+   "fecha": "2022-09-19T02:46:00.000Z",
+   "fuente": "El Colombiano",
+   "resumen": "Tres mesas de trabajo con sede en los municipios de Caucasia, Tarazá y Puerto Valdivia fueron convocadas por la Procuraduría General de la Nación para hacerle seguimiento a los riesgos del proyecto ...",
+   "imagen": null
   },
   {
    "titulo": "El asesinato del gerente del hospital de Caucasia sigue impune",

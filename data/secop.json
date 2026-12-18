@@ -1,6 +1,22 @@
 {
- "hora": "2026-12-18T07:41:05.873Z",
+ "hora": "2026-12-18T14:38:03.374Z",
  "contratos": [
+  {
+   "tipo": "contrato",
+   "id": "CO1.PCCNTR.10293948",
+   "entidad": "ALCALDIA DE CAUCASIA",
+   "objeto": "CONTRATO INTERADMINISTRATIVO DE MANDATO SIN REPRESENTACIÓN POR ADMINISTRACIÓN DELEGADA DE RECURSOS PARA LA CONSTRUCCIÓN DE ESCENARIO DEPORTIVO EN LA ZONA URBANA DEL BARRIO LA PROSPERIDAD; PARA EL DESARROLLO DEL ESPARCIMIENTO; LA SANA CONVIVENCIA Y RECONSTRUCCIÓN DEL TEJIDO SOCIAL MUNICIPIO DE CAUCASIA.",
+   "contratista": "EMPRESA DE DESARROLLO URBANO DE ANDES - EDUAN",
+   "valor": 1235489932.07,
+   "pagado": null,
+   "facturado": null,
+   "estado": "Aprobado",
+   "inicio": null,
+   "fin": "2026-12-31",
+   "firma": "2026-12-16",
+   "diasAdicionados": 0,
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11374655&isFromPublicArea=True&isModal=true&asPopupView=true"
+  },
   {
    "tipo": "contrato",
    "id": "CO1.PCCNTR.10272283",
@@ -1904,25 +1920,31 @@
    "firma": "2024-06-11",
    "diasAdicionados": 0,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6145922&isFromPublicArea=True&isModal=true&asPopupView=true"
-  },
-  {
-   "tipo": "contrato",
-   "id": "CO1.PCCNTR.6399112",
-   "entidad": "ALCALDIA DE CAUCASIA",
-   "objeto": "CONSTRUCCION DE POZO PROFUNDO PARA AGUA EN LA INSTITUCION EDUCATIVA DEL CORREGIMIENTO DE RIO VIEJOEN ZONA RURAL DEL MUNICIPIO DE CAUCASIA - ANTIOQUIA.",
-   "contratista": "CONSTRUDISEÑOS Y SERVICIOS A.M S.A.S",
-   "valor": 70363165,
-   "pagado": null,
-   "facturado": null,
-   "estado": "En ejecución",
-   "inicio": "2024-06-11",
-   "fin": "2024-08-10",
-   "firma": "2024-06-11",
-   "diasAdicionados": 0,
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6140419&isFromPublicArea=True&isModal=true&asPopupView=true"
   }
  ],
  "procesos": [
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.11518926",
+   "entidad": "EMPRESA PARA EL DESARROLLO URBANO, RURAL Y HABITAT DEL URABA EICE EDURHABA",
+   "objeto": "OPTIMIZACIÓN DE REDES DE ACUEDUCTO Y ALCANTARILLADO EN EL MUNICIPIO DE CAUCASIA; DEPARTAMENTO DE ANTIOQUIA",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2026-12-15",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11372319"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.11496206",
+   "entidad": "EMPRESA DE VIVIENDA DE ANTIOQUIA-VIVA",
+   "objeto": "CONVENIO INTERADMINISTRATIVO PARA AUNAR ESFUERZOS TECNICOS; ADMINISTRATIVOS Y FINANCIEROS ENTRE LA EMPRESA DE VIVIENDA DE ANTIOQUIA - VIVA Y EL MUNICIPIO DE CAUCASIA PARA EL MEJORAMIENTO DE VIVIENDAS",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2026-12-09",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11348240"
+  },
   {
    "tipo": "proceso",
    "id": "CO1.REQ.11477829",
@@ -1939,7 +1961,7 @@
    "id": "CO1.REQ.11468278",
    "entidad": "ALCALDIA DE CAUCASIA",
    "objeto": "CONSTRUCCION DE ANDENES Y MEJORAMIENTO DEL ESPACIO PUBLICO CALLE 10A - ZONA URBANA DEL MUNICIPIO DE CAUCASIA ANTIOQUIA.",
-   "contratista": "No Definido",
+   "contratista": "CONSTRUDISEÑOS Y SERVICIOS A.M S.A.S",
    "valor": 49000000,
    "estado": "Seleccionado",
    "firma": "2026-12-03",
@@ -1988,17 +2010,6 @@
    "estado": "Evaluación",
    "firma": "2026-11-10",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11208804"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.11318539",
-   "entidad": "ECO 360 E.S.P. S.A.S",
-   "objeto": "MEJORAMIENTO Y CONSTRUCCION DEL POLIDEPORTIVO SUR ZONA URBANA DEL MUNICIPIO DE CAUCASIA ANTIOQUIA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2026-11-04",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11174001"
   },
   {
    "tipo": "proceso",
@@ -2709,7 +2720,7 @@
    "id": "CO1.REQ.9460109",
    "entidad": "EMPRESA PARA EL DESARROLLO URBANO, RURAL Y HABITAT DEL URABA EICE EDURHABA",
    "objeto": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL PARA LA CONSTRUCCION; MEJORAMIENTO; ADECUACIÓN Y DOTACIÓN DEL ESPACIO PÚBLICO EN EL PARQUE EL PALMAR; EN LA ZONA URBANA DEL MUNICIPIO",
-   "contratista": "No Definido",
+   "contratista": "SUMINISTROS E INTERVENTORIAS DE URABA ZOMAC S.A.S",
    "valor": null,
    "estado": "Publicado",
    "firma": "2025-12-19",
@@ -2742,7 +2753,7 @@
    "id": "CO1.REQ.9454699",
    "entidad": "EMPRESA PARA EL DESARROLLO URBANO, RURAL Y HABITAT DEL URABA EICE EDURHABA",
    "objeto": "CONSTRUCCION; MEJORAMIENTO; ADECUACIÓN Y DOTACIÓN DEL ESPACIO PÚBLICO EN EL PARQUE EL PALMAR; EN LA ZONA URBANA DEL MUNICIPIO DE CAUCASIA DEPARTAMENTO DE ANTIOQUIA",
-   "contratista": "No Definido",
+   "contratista": "CONSORCIO PALMAR - 360°",
    "valor": null,
    "estado": "Publicado",
    "firma": "2025-12-18",
@@ -2791,17 +2802,6 @@
    "estado": "Publicado",
    "firma": "2025-12-15",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9295920"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9414287",
-   "entidad": "EMPRESA DE DESARROLLO URBANO DE ANDES - EDUAN",
-   "objeto": "MEJORAMIENTO DE INFRAESTRUCTURA DEPORTIVA EN EL ESTADIO DE FUTBOL DEL MUNICIPIO DE CAUCASIA ANTIOQUIA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2025-12-10",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9273750"
   }
  ],
  "ok": true
