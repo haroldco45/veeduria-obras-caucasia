@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-19T20:48:57.810Z",
+ "hora": "2026-12-20T03:20:59.377Z",
  "contratos": [
   {
    "tipo": "contrato",
@@ -42,11 +42,11 @@
    "valor": 659071743.99,
    "pagado": null,
    "facturado": null,
-   "estado": "Aprobado",
-   "inicio": null,
-   "fin": "2026-12-31",
+   "estado": "Modificado",
+   "inicio": "2026-12-10",
+   "fin": "2027-02-28",
    "firma": "2026-12-03",
-   "diasAdicionados": 0,
+   "diasAdicionados": 58,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11321261&isFromPublicArea=True&isModal=true&asPopupView=true"
   },
   {
