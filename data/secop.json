@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-22T08:22:52.757Z",
+ "hora": "2026-12-22T16:01:35.372Z",
  "contratos": [
   {
    "tipo": "contrato",
@@ -10,11 +10,11 @@
    "valor": 1235489932.07,
    "pagado": null,
    "facturado": null,
-   "estado": "Aprobado",
-   "inicio": null,
-   "fin": "2026-12-31",
+   "estado": "Modificado",
+   "inicio": "2026-12-16",
+   "fin": "2027-03-30",
    "firma": "2026-12-16",
-   "diasAdicionados": 0,
+   "diasAdicionados": 89,
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11374655&isFromPublicArea=True&isModal=true&asPopupView=true"
   },
   {
@@ -1925,6 +1925,39 @@
  "procesos": [
   {
    "tipo": "proceso",
+   "id": "CO1.REQ.11528154",
+   "entidad": "INSTITUCION EDUCATIVA MARCO FIDEL SUAREZ",
+   "objeto": "LA CASA DEL DIDACTICO Y TECNOLOGIA S.A.S.",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2026-12-17",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11380541"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.11528008",
+   "entidad": "INSTITUCION EDUCATIVA MARCO FIDEL SUAREZ",
+   "objeto": "KARINA ESTHER TORRES",
+   "contratista": "No Definido",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2026-12-17",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11380224"
+  },
+  {
+   "tipo": "proceso",
+   "id": "CO1.REQ.11531747",
+   "entidad": "EMPRESA DE DESARROLLO URBANO DE ANDES - EDUAN",
+   "objeto": "INTERVENTORIA TECNICA; ADMINISTRATIVA; FINANCIERA. LEGAL Y AMBIENTAL PARA EL CONTRATO DE OBRA CUYO OBJETO ES MEJORAMIENTO Y EMBELLECIMIENTO DE LA ETAPA 1 EN LA ZONA EXTERNA DE LA PLAZA DE MERCADO DE",
+   "contratista": "Construcciones, Servicios y Suministros Integrales de Antioquia SAS",
+   "valor": null,
+   "estado": "Publicado",
+   "firma": "2026-12-17",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11383749"
+  },
+  {
+   "tipo": "proceso",
    "id": "CO1.REQ.11518926",
    "entidad": "EMPRESA PARA EL DESARROLLO URBANO, RURAL Y HABITAT DEL URABA EICE EDURHABA",
    "objeto": "OPTIMIZACIÓN DE REDES DE ACUEDUCTO Y ALCANTARILLADO EN EL MUNICIPIO DE CAUCASIA; DEPARTAMENTO DE ANTIOQUIA",
@@ -2208,17 +2241,6 @@
    "estado": "Publicado",
    "firma": "2026-09-23",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10943044"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.11080007",
-   "entidad": "REGIÓN DE PLANEACIÓN Y GESTIÓN DEL BAJO CAUCA",
-   "objeto": "SA-005-2026 (Manifestación de interés (Menor Cuantía))",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Evaluación",
-   "firma": "2026-09-22",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10935620"
   },
   {
    "tipo": "proceso",
@@ -2780,28 +2802,6 @@
    "estado": "Publicado",
    "firma": "2025-12-16",
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9298449"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9437122",
-   "entidad": "INSTITUCION EDUCATIVA RURAL MARGENTO",
-   "objeto": "ALVARO JOSE NIEBLES VILLA",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2025-12-15",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9295342"
-  },
-  {
-   "tipo": "proceso",
-   "id": "CO1.REQ.9437344",
-   "entidad": "INSTITUCION EDUCATIVA RURAL MARGENTO",
-   "objeto": "JHON MARIO HENAO",
-   "contratista": "No Definido",
-   "valor": null,
-   "estado": "Publicado",
-   "firma": "2025-12-15",
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9295920"
   }
  ],
  "ok": true
