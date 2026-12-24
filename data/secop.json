@@ -1,5 +1,5 @@
 {
- "hora": "2026-12-23T21:00:27.181Z",
+ "hora": "2026-12-24T01:39:16.795Z",
  "contratos": [
   {
    "tipo": "contrato",
@@ -633,7 +633,7 @@
    "contratista": "Eidy Johana Cuesta Rentería",
    "valor": 47217053,
    "pagado": 37742059,
-   "facturado": 42479556,
+   "facturado": 47217053,
    "estado": "En ejecución",
    "inicio": "2026-02-02",
    "fin": "2026-11-30",
